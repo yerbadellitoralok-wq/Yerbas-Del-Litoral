@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yerba del Litoral</title>
+  <style>
+    :root {
+      --verde: #2e7d32;
+      --verde-oscuro: #1b5e20;
+      --beige: #f6fff6;
+      --blanco: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--beige);
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background-color: var(--verde);
+      color: var(--blanco);
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    nav {
+      background-color: var(--verde-oscuro);
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem 0;
+    }
+    nav a {
+      color: var(--blanco);
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #c8e6c9;
+    }
+
+    /* HERO */
+    .hero {
+      background: url("https://upload.wikimedia.org/wikipedia/commons/2/2f/Yerba_mate_leaf.jpg") no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 1rem;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: var(--verde-oscuro);
+    }
+
+    /* PRODUCTOS */
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .producto {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: white;
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .producto:hover {
+      transform: scale(1.05);
+    }
+    .producto img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+
+    /* CONTACTO */
+    .contacto p {
+      font-size: 1.1rem;
+      text-align: center;
+    }
+
+    .contacto a {
+      color: var(--verde-oscuro);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contacto a:hover {
+      text-decoration: underline;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--verde);
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Yerba del Litoral</h1>
+    <p>Auténtico sabor misionero</p>
+  </header>
+
+  <nav>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <div class="hero">
+    <h2>El litoral en cada mate</h2>
+    <p>Calidad, tradición y naturaleza en tu mesa</p>
+  </div>
+
+  <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En <b>Yerba del Litoral</b> trabajamos con pasión para llevarte la mejor yerba mate
+      desde el corazón de Misiones. Nos enorgullece mantener vivas las tradiciones, 
+      respetando la tierra y garantizando un producto natural y auténtico.
+    </p>
+  </section>
+
+  <section id="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="productos">
+      <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Yerba_mate_con_palo.jpg/320px-Yerba_mate_con_palo.jpg" alt="Yerba Tradicional">
+        <h3>Yerba Tradicional</h3>
+        <p>Un sabor intenso y auténtico, perfecto para los amantes del mate clásico.</p>
+      </div>
+      <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Erva-mate.jpg" alt="Yerba Suave">
+        <h3>Yerba Suave</h3>
+        <p>Blend equilibrado, sabor suave y amigable para todos los paladares.</p>
+      </div>
+      <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Mate_gourd.jpg" alt="Accesorios de mate">
+        <h3>Accesorios</h3>
+        <p>Mates, bombillas y todo lo que necesitás para compartir un buen mate.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>📍 Misiones, Argentina</p>
+    <p>📞 +54 9 376 XXXX XXX</p>
+    <p>📧 contacto@yerbadellitoral.com</p>
+    <p>💬 <a href="https://wa.me/549376XXXXXXX" target="_blank">Escribinos por WhatsApp</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Yerba del Litoral - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
